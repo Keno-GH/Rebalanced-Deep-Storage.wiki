@@ -1,4 +1,4 @@
-New Research Projects
+### New Research Projects
 
 - Neolithic Storage - Things like baskets and pots.
 - Boxes Storage - Crates, boxes.
@@ -8,14 +8,14 @@ New Research Projects
 - Pallets - Everything that is on top of a pallet or just a pallet. It requires Complex Furniture research.
 - Cardboard Storage - Cheaper and faster to use boxes, but also weaker. It also allows the use of storage that uses small cardboard boxes. Requires Complex Furniture research.
 
-Used Vanilla Research Projects
+### Used Vanilla Research Projects
 
 - Stonecutting for Pit, Pots and Granary, becuase they require bricks to be built.
 - Complex Clothing for Bundles Wraps.
 - Beer brewing for wooden barrels.
 - Smithing for Skip
 
-LWM's Deep Storage Changes (Mostly research and mod support)
+### LWM's Deep Storage Changes (Mostly research and mod support)
 
 - Food Basket is still a raw food storage but now requires Neolithic Storage research.
 - Skip is a toosable storage now requires smithing research.
@@ -30,14 +30,14 @@ LWM's Deep Storage Changes (Mostly research and mod support)
 - Pallet is a pallet type of storage and now requires pallets research.
 - Covered Pallet is a pallet and soft loose type of storage and now requires Pallets and Complex Clothing research.
 
-Little Storage Changes are the same as their bigger counterparts
+### Little Storage Changes are the same as their bigger counterparts
 
 - Small Food Basket is still a raw food storage but now requires Neolithic Storage research.
 - Small Double Shelf is still a general purpose storage but now requires Medieval storage research.
 - Small Meal Tray Rack and Small Hampers now require Modern Storage research.
 - Small Hampers are now a soft loose type of storage and now requires Modern Storage research.
 
-Primitive Storage Changes
+### Primitive Storage Changes
 
 - Storage Tent now stores 18 stacks of any kind (2 per tile). It costs 100 wood, 50 steel and 120 textiles to build. It now requires Neolithic Storage research.
 - Stone Pots now stores 3 stacks of loose items. It is faster to use if it only stores one kind of Item. It costs 30 blocks to build. It now requires Stonecutting and - Neolithic Storage research. If Vanilla Furniture Expanded - Art is present, it will require Pottery research instead of Neolithic Storage.
@@ -46,7 +46,7 @@ Primitive Storage Changes
 - Woven Baskets now stores 5 pieces of apparel with a total weight of 1.5kg. It now requires Neolithic Storage research.
 - Woodpile now stores 9 stacks of wood (3 per tile). It costs 75 wood to build.
 
-DocWorld Changes
+### DocWorld Changes
 
 - Brick piles now stores 3 stacks of bricks. It costs 50 blocks to build. It is faster to use if only stores one kind of item. It now requires Stonecutting research.
 - Large Wooden logs now store 9 stacks of wood (3 per tile). It costs 75 wooden logs to build. It doesn't require research to build anymore.
@@ -80,10 +80,10 @@ DocWorld Changes
 - Large Spacer Container now stores 8 stacks of general items (4 per tile). It costs 160 steel, 50 plasteel, 100 silver and 3 components to build. It requires Modern - Storage, Boxes and Fabrication research.
 - Spacer Container Pile now stores 32 stacks of general items (8 per tile). It costs 400 steel, 230 plasteel, 400 silver and 12 components to build. It requires Modern - Storage, Boxes and Fabrication research.
 - Spacer Storage now stores 18 stacks of general items (6 per tile). It costs 200 steel, 150 plasteel, 500 silver and 8 components to build. It requires Modern Storage, - Boxes and Fabrication research.
-- If Vanilla Books Expanded is present, Bookshelf now stores 40 pieces of papers (20 per tile). It costs 50 stuff to build. It now requires Modern Storage research.
+- If Vanilla Books Expanded or A Rimwmorld of Magic is present, Bookshelf now stores 40 pieces of papers (20 per tile). It costs 50 stuff to build. It now requires Modern Storage research.
 - If Rimfridge is present, Fridge now stores 4 stacks of food. It now requires Modern Storage research.
 
-Simple Storage Changes
+### Simple Storage Changes
 
 - Wooden Basket now stores 3 pieces of apparel with a total weight of 1kg. It now requires Neolithic Storage research.
 - Barrels now store 3 stacks of drinkable liquids. It is incridibly slow to use if you have variety of liquids in it. It cost 60 Wood. It requires Brewing research.
@@ -95,12 +95,12 @@ Simple Storage Changes
 - Small pile of metal crates now store 8 stacks of general items (2 per tile). It costs 200 steel. It is slow to use. It requires Smithing and Box Storage research.
 - Pile of metal crates now store 12 stacks of general items (3 per tile). It costs 400 steel. It is slower to use. It requires Smithing and Box Storage research.
 - Big piles of metal crates now store 18 stacks of general items (3 per tile). It costs 600 steel. It is slower to use. It requires Smithing and Box Storage research.
-- Wooden Crate A now stores 2 stacks of general items (2 per tile) with a total mass of 20kg. It costs 40 wood. It requires Box Storage research.
-- Wooden Crate A2 now stores 4 stacks of general items (2 per tile) with a total mass of 50kg (25kg per tile). It costs 120 wood. It requires Box Storage research.
-- Wooden Crate A3 now stores 8 stacks of general items (2 per tile) with a total mass of 100kg (25kg per tile). It costs 200 wood. It requires Box Storage research.
-- Wooden Crate A4 now stores 12 stacks of general items (3 per tile) with a total mass of 160kg (40kg per tile). It costs 320 wood. It requires Box Storage research.
-- Wooden Crate B now stores 2 stacks of general items with a total mass of 40kg. It costs 50 wood. It requires Box Storage research.
-- Wooden Crate c now stores 6 stacks of general items (3 per tile) with a total mass of 80kg (40kg per tile). It costs 150 wood. It requires Box Storage research.
+- Wooden Crate A now stores 2 stacks of general items (2 per tile) with a total mass of 20kg. It costs 30 wood. It requires Box Storage research.
+- Wooden Crate A2 now stores 4 stacks of general items (2 per tile) with a total mass of 50kg (25kg per tile). It costs 60 wood. It requires Box Storage research.
+- Wooden Crate A3 now stores 8 stacks of general items (2 per tile) with a total mass of 100kg (25kg per tile). It costs 130 wood. It requires Box Storage research.
+- Wooden Crate A4 now stores 12 stacks of general items (3 per tile) with a total mass of 160kg (40kg per tile). It costs 250 wood. It requires Box Storage research.
+- Wooden Crate B now stores 2 stacks of general items with a total mass of 40kg. It costs 40 wood. It requires Box Storage research.
+- Wooden Crate c now stores 6 stacks of general items (3 per tile) with a total mass of 80kg (40kg per tile). It costs 140 wood. It requires Box Storage research.
 - Vending Machines now stores up to 10 stacks of small items with a total mass of 20kg and a max mass per item of 0.5kg. It costs 60 metalic stuff to build. It now - requires Modern Storage and Cardboard Boxes research.
 - Medicine Storage now stores 10 stacks of medical items. It costs 80 metallic stuff and 1 component to build. It now requires Modern Storage research.
 - Safe now stores 4 stacks of general items. It costs 250 metallic stuff, 50 plasteel and 1 component to build. It now requires Modern Storage and Machining research.
@@ -116,7 +116,7 @@ Simple Storage Changes
 - Industrial Shelf (empty) footprint is now 5x2. It can store 70 stacks of heavy items (7 per tile) with a total mass of 4500kg (450kg per cell). It costs 750 steel to - build. It now requires Industrial Storage and Machining research.
 - Industrial Shelf (full) footprint is now 5x2. It can store 80 stacks of general items (8 per tile) with a total mass of 4500kg (450kg per cell). It costs 750 steel and - 1500 wood to build. It now requires Industrial Storage, Boxes, Pallets and Machining research.
 - Industrial Dumpsters footprints are now 4x2. They can store 64 stacks of toosable items (6 per tile). They cost 500 steel to build. They require Industrial research.
-- Silo footprint is now 4x3. It can store 120 stacks of vegetables and plant matter. It costs 600 steel to build. It requires Industrial Storage and Machining research.
+- Silo footprint is now 4x3. It can store 120 stacks of vegetables and plant matter, including Hay. It costs 600 steel to build. It requires Industrial Storage and Machining research.
 - Containers footprint is now 5x2. It can store 50 stacks of small items, apparel or weapons (5 per tile). It costs 800 steel to build. It now requires Industrial - Storage research.
 - Small Lockers now stores 10 stacks of apparel with a total mass of 5kg. It costs 60 metalic stuff to build. It now requires Modern Storage research.
 - Large Lockers now stores 20 stacks of apparel (10 per tile) with a total mass of 10kg (5kg per tile). It costs 60 metalic stuff to build. It now requires Modern - Storage research.
@@ -130,7 +130,7 @@ Simple Storage Changes
 - If Vanilla Books Expanded is present, Post Box now stores 20 pieces of papers. It costs 50 stuff to build. It now requires Modern Storage research.
 - If Yayo's Combat 3 or Combat Extended is present ammo boxes will be present and store ammo only.
 
-Simple Storage: Refrigeration Changes
+### Simple Storage: Refrigeration Changes
 - Refrigerator now stores 8 stacks of food (4 per tile). And costs 200 steel and 4 components to build. It now requires Modern Storage research.
 - Ice Box now stores 16 stacks of food (4 per tile). And costs 250 steel and 8 components to build. It now requires Modern Storage research.
 - Refrigerated Box Trucks now stores 40 stacks of food (5 per tile). And costs 800 steel and 15 components to build. It now requires Industrial Storage research.
