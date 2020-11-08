@@ -11,3 +11,5 @@ Probably because balancing or visual logic issues, but there is a (very high) ch
 
 ### How to change settings per building
 
+[Follow this guide](https://github.com/Keno-GH/Rebalanced-Deep-Storage/wiki/How-to-change-LWM's-Deep-Storage-settings-for-buildings.)
+
