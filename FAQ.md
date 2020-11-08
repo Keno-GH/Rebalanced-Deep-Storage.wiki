@@ -1,5 +1,3 @@
-![](https://i.imgur.com/M7Ayz5w.png)
-
 ### Where can I see ALL the changes?
 
 This list will probably be outdated at some point, but you can find it in my GitHub; [url=https://github.com/Keno-GH/Rebalanced-Deep-Storage/wiki/All-the-changes]here[/url]
