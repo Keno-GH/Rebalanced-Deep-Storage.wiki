@@ -9,6 +9,10 @@ If you found an issue, please post it an issue or a comment in the Steam mod pag
 
 Probably because balancing or visual logic issues, but there is a (very high) chance that I did it wrongly. Please send your suggestions in the comments or an issue here.
 
+### Is this safe to add midgame?
+
+Yes. Since most buildings are nerfed, the excess will be taken out by your pawns as soon as they find another stockpile or building that can accept it.
+
 ### How to change settings per building
 
 [Follow this guide](https://github.com/Keno-GH/Rebalanced-Deep-Storage/wiki/How-to-change-LWM's-Deep-Storage-settings-for-buildings.)
